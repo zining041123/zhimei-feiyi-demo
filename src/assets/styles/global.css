@@ -1,0 +1,66 @@
+html {
+  font-size: 17px;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+  margin: 0;
+  background: var(--zm-bg);
+  color: var(--zm-text);
+  font-family: 'Noto Sans SC', 'PingFang SC', sans-serif;
+  line-height: 1.55;
+}
+
+h1,
+h2,
+h3,
+.zm-serif {
+  font-family: 'ZCOOL XiaoWei', 'Noto Serif SC', serif;
+}
+
+.zm-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+a {
+  color: #8b4513;
+  text-decoration: none;
+}
+a:hover {
+  color: var(--zm-red);
+}
+
+.zm-card {
+  background: var(--zm-card);
+  border: 1px solid var(--zm-border);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px var(--zm-shadow);
+}
+
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.25s ease;
+}
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+
+.el-button--primary {
+  --el-button-bg-color: var(--zm-gold);
+  --el-button-border-color: var(--zm-gold);
+  --el-button-hover-bg-color: var(--zm-gold-light);
+  --el-button-hover-border-color: var(--zm-gold-light);
+  --el-button-active-bg-color: #9a7209;
+  --el-button-active-border-color: #9a7209;
+  color: #fff !important;
+}
+
+.el-tabs__item.is-active {
+  color: var(--zm-red) !important;
+}
+.el-tabs__active-bar {
+  background-color: var(--zm-red) !important;
+}

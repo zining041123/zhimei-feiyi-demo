@@ -1,0 +1,19 @@
+:root {
+  /* 浅色底色 */
+  --zm-bg: #ffffff;
+  --zm-bg-2: #f7f4ef;
+  --zm-card: #ffffff;
+  /* 顶栏暗红 */
+  --zm-header-bg: #6e1419;
+  --zm-header-bg-hover: #5a1014;
+  /* 点缀色 */
+  --zm-gold: #b8860b;
+  --zm-gold-light: #c9a227;
+  --zm-red: #8b1a1a;
+  --zm-text: #2a241c;
+  --zm-text-dim: #5a5348;
+  --zm-border: rgba(110, 20, 25, 0.18);
+  --zm-shadow: rgba(42, 36, 28, 0.08);
+}
+
+/* 不再使用 html.dark 深色方案 */
